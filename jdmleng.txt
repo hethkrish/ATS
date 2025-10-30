@@ -1,0 +1,91 @@
+Job Title: Quantum AI Research Engineer (Deep Learning & Generative AI)
+Location: Hybrid / Remote
+Employment Type: Internship / Full-time
+Experience Level: Intermediate (B.Tech Final Year or Graduate)
+Duration: 6–12 months
+Start Date: Immediate
+About the Role
+
+We are seeking a highly motivated Quantum AI Research Engineer to join our innovation-driven R&D team. The ideal candidate should possess a strong foundation in Deep Learning, Quantum Machine Learning (QML), and Generative AI, with hands-on experience developing and optimizing AI models for real-world applications such as autonomous systems, healthcare, and human–AI interaction.
+
+You will contribute to cutting-edge projects involving Quantum Neural Networks (QNNs), Quantum Convolutional Neural Networks (QCNNs), and Generative AI architectures, applying your skills to create efficient, interpretable, and scalable AI solutions.
+
+Key Responsibilities
+
+Research & Development:
+
+Design, implement, and optimize Quantum Machine Learning models (QNNs, QCNNs) for automotive, healthcare, and cognitive systems.
+
+Conduct experiments comparing classical vs. quantum neural architectures using simulation platforms like PennyLane and Qiskit.
+
+Develop Deep Learning models (CNN, RNN, Transformer-based) for EEG signal analysis, cognitive load classification, and computer vision tasks.
+
+Explore and deploy Generative AI applications using multimodal models (e.g., Gemini, OpenAI API, Hugging Face Transformers).
+
+Application Development:
+
+Integrate quantum and generative AI models into real-time applications (e.g., ADAS, healthcare diagnostic tools, emotional support chatbots).
+
+Build and deploy prototypes using Streamlit, Flask, or FastAPI for AI-driven user interfaces.
+
+Optimization & Evaluation:
+
+Implement algorithmic enhancements (e.g., Harris Hawk, Grasshopper Optimization) to improve model convergence and accuracy.
+
+Evaluate model performance using statistical metrics and deploy optimized solutions in test environments.
+
+Collaboration:
+
+Work with interdisciplinary teams of data scientists, quantum researchers, and software engineers.
+
+Document research progress and present findings through reports and technical discussions.
+
+Required Skills & Tools
+
+Programming Languages: Python, Java
+
+Frameworks: TensorFlow, PyTorch, Scikit-learn, Pennylane, Qiskit, Hugging Face Transformers
+
+Data Science Libraries: NumPy, Pandas, SciPy, OpenCV
+
+Generative AI & Cloud: OpenAI API, Gemini API, Google Cloud Platform, AWS
+
+Dev Tools: GitHub, VS Code, Anaconda, Kubernetes, MySQL
+
+Bonus: Experience with Salesforce (CRM), Apex, MATLAB, or quantum circuit visualization tools
+
+Preferred Qualifications
+
+B.Tech in Computer Science Engineering (2026 graduate or equivalent)
+
+Proven experience in:
+
+Quantum Machine Learning applications (automotive or sensor-based data)
+
+Cognitive load EEG signal analysis or brain-computer interface (BCI) projects
+
+Generative AI app development and deployment
+
+Strong understanding of algorithm optimization techniques and model evaluation frameworks
+
+Demonstrated leadership or mentorship roles in research or club teams
+
+Soft Skills
+
+Analytical and critical thinking
+
+Excellent communication and presentation abilities
+
+Teamwork and collaboration in interdisciplinary environments
+
+Adaptability to emerging AI frameworks and technologies
+
+What You’ll Gain
+
+Opportunity to contribute to state-of-the-art research in Quantum AI & Generative AI
+
+Mentorship from experts in Quantum Computing, Cognitive AI, and Deep Learning
+
+Publication and patent opportunities in applied AI research
+
+Exposure to real-world industrial applications in automotive, cognitive, and healthcare AIe Learning, or a related field. A Ph.D. is highly desirable. -strong communication skills, with the ability to effectively convey complex technical concepts to a diverse audience. -You possess a proactive mindset, with the ability to work independently and collaboratively in a fast-paced, dynamic environment. Additional Information: - The candidate should have a minimum of 5 years of real time experience in Machine Learning. - A 15 years full time education is required.
